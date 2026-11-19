@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@theme {
+ --font-sans: 'DM Sans', sans-serif;
+ --font-display: 'Manrope', sans-serif;
+ --color-brand: #7c3aed;
+}
+@layer base {html{scroll-behavior:auto}body{@apply bg-[#f7f8fc] text-slate-900 antialiased}button,a{touch-action:manipulation}*{box-sizing:border-box}}
+@layer components {
+ .container-site{@apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12}
+ .headtitle{@apply font-display text-4xl font-extrabold leading-[1.12] tracking-[-.045em] sm:text-5xl lg:text-6xl}
+ .subtitle{@apply font-display text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl}
+ .desc{@apply text-base leading-7 text-slate-500 sm:text-lg sm:leading-8}
+ .eyebrow{@apply text-xs font-extrabold uppercase tracking-[.22em] text-violet-600}
+ .surface-card{@apply rounded-3xl border border-slate-200/70 bg-white shadow-[0_16px_60px_-40px_rgba(41,30,90,.32)]}
+ .section-space{@apply py-20 sm:py-28}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important
+  }
+}

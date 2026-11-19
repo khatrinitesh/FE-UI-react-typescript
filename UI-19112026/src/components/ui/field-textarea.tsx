@@ -1,0 +1,4 @@
+import { forwardRef, type TextareaHTMLAttributes } from 'react'
+import { cn } from '../../lib/utils'
+type Props=TextareaHTMLAttributes<HTMLTextAreaElement>&{label:string;error?:string}
+export const FieldTextarea=forwardRef<HTMLTextAreaElement,Props>(function FieldTextarea({id,name,label,error,className,...props},ref){const fieldId=id||name;return <div className="space-y-2"><label htmlFor={fieldId} className="block text-sm font-semibold text-slate-700">{label}</label><textarea ref={ref} id={fieldId} name={name} aria-invalid={Boolean(error)} aria-describedby={error?`${fieldId}-error`:undefined} className={cn('min-h-32 w-full resize-y rounded-xl border border-slate-200 bg-white p-4 text-sm outline-none transition placeholder:text-slate-400 focus:border-violet-500 focus:ring-4 focus:ring-violet-100 aria-invalid:border-rose-400',className)} {...props}/>{error?<p id={`${fieldId}-error`} role="alert" className="text-xs text-rose-600">{error}</p>:null}</div>})

@@ -1,0 +1,3 @@
+import { AnimatePresence, motion } from 'motion/react'
+import { LoaderCircle } from 'lucide-react'
+export function LoaderOverlay({open,label='Processing...'}:{open:boolean;label?:string}){return <AnimatePresence>{open&&<motion.div initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} className="fixed inset-0 z-50 grid place-items-center bg-slate-950/40 p-5 backdrop-blur-sm" role="status" aria-live="polite"><motion.div initial={{y:8,scale:.97}} animate={{y:0,scale:1}} exit={{y:8,scale:.97}} className="flex items-center gap-3 rounded-2xl bg-white px-6 py-5 shadow-2xl"><LoaderCircle className="size-5 animate-spin text-violet-600"/><span className="font-semibold text-slate-900">{label}</span></motion.div></motion.div>}</AnimatePresence>}
