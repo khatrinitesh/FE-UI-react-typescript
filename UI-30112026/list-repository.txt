@@ -1,0 +1,431 @@
+3D Card effect
+3D pin
+404 error
+Accordion
+ActiveClass
+add
+AddClass
+Alert Buttons
+Alerts
+Animate icons
+Animated buttons
+Animated Search
+Animation
+Arrows
+Aspect Ratio
+Aurora Background
+Autocomplete
+Avatar images
+Background Beams With Collision
+Background Boxes
+Background lines
+Banner
+Bento Grid
+Big header
+Black and white image
+Block buttons
+Blog Layout
+Blur background image
+Body Text
+Border around image
+Border frame
+Bottom border nav links
+Bottom navigation
+Breadcrumbs
+Browser window
+Bullet color
+Bullet list
+Button group
+Button on image
+Calc
+Calculator
+Calendar
+Callout
+Canvas Reveal Effect
+Car running
+Card Hover Effect
+Card Spotlight
+Card Stack
+Cards
+Cascading dropdown
+Center button div
+Center images
+Center tables
+Center vertically
+Center website
+Centered menu link
+Change background color with dropdown menu
+Change background on scroll
+Changing active menu item on page scroll
+Character counter
+Chat Message
+Check checkbox
+Check if value isNumeric
+Checkout form
+Circle Menu for mobile
+Circles dots
+classList
+Clear input field
+Clearfix
+Click dropdowns
+Closable list items
+Close
+Collapsed sidebar
+Collapsed sidepanel
+Collapsible
+Color picker
+Colorful Text
+Column cards
+Coming soon page
+Compare
+Comparison table
+Contact Chips
+Contact form
+Contact Section
+Container Cover
+Container Scroll Animation
+Contenteditable border
+Copy text to clipboard
+Countdown timer
+Coupon
+Create zoom in and out an image
+Crud
+Cursor
+Curtain Menu
+Custom checkbox
+Custom file upload
+Custom radio
+Custom scrollbar
+Custom select
+Cutout text
+Dashboard (Admin template & Backend template)
+Datatable
+Datepicker
+Delete modal
+Detect capslock
+Detect user Browser
+Device look
+Direction Aware Hover
+Disable right click
+Display element hover
+Divider
+Download buttons
+Download link
+Draggable html element
+Dropdown in sidenav
+Dropdown in topnav
+Dropmorphism
+Dropup
+Emailer
+Empty input validation
+Equal height
+Equal width nav links
+Evervault Card
+Example website
+Expandable Cards
+Expanding grid
+fadeIn
+fadeOut
+fadeToggle
+Fading buttons
+Fatnav
+Favicon
+Feature sections
+Fieldset and Legend
+Filter dropdown
+Filter elements
+Filter list
+Filter table
+Filter Transition
+Find hidden element
+Fixed Footer
+Fixed header
+Fixed menu
+Fixed sidebar
+Flexbox
+flickering grid
+Flip an image
+Flip box
+Flip card
+Flipbook
+Floating Dock
+Floating images left and right to wrap text
+Floating Navbar
+Focus Cards
+Folded Corner
+Following pointer
+Font Face
+Footer
+Form on image
+Form Validation
+Form with icons
+Frosted glass effect
+Full height element
+Full page background image
+Full page background with content
+Fullscreen navigation
+Fullscreen search
+Fullscreen video
+Fullscreen window
+Full-width Table
+Get checkbox values using checkbox name
+Github Globe
+Glare Card
+Glassmorphism
+Glowing effect
+Glowing Stars
+Glowing text
+Google charts
+Google fonts
+Google Gemini Effect
+Google maps
+Google search engine
+Google Translate
+Gradient Animation
+Gradient bg scroll
+Grid and Dot Backgrounds
+Grid layout
+Grid tile
+Grid tile
+Headlines animation text effect
+Hero Highlight 
+Hero image
+Hide
+Hide navbar on scroll
+Hide scrollbar
+Highlight nav on div scroll
+Horizontal line with words in the middle overlaying
+Horizontal scroll menu
+Hotspot
+Hover Border Gradient
+Hover dropdowns
+Hover sidenav buttons
+Hover tabs
+How do vertically center text
+How to center an image in a div
+How to disable the resize grabber
+How to remove the arrows from input type number
+How to vertically middle align floating elements of unknown heights
+Icon bar
+Icon buttons
+Iframe embed autoplay
+Image burst
+Image comparison slider
+Image effects
+Image grid
+Image magnifier glass
+Image overlay
+Image overlay fade
+Image overlay icon
+Image overlay slide
+Image overlay text
+Image overlay title
+Image overlay zoom
+Image text
+Image text blocks
+Image zoom
+Infinite moving cards
+Inline form
+Input field in navbar
+Input focus autowidth
+Labels
+Lamp Effect
+Lens
+Lightbox
+Link Preview
+List grid view
+List group
+List without bullets
+Load more
+Loaders
+Loading buttons
+Login form
+Login form in navbar
+Macbook scroll
+Magnetic effects
+Mailto
+Markdown editor
+Material input
+Media queries
+Meet the team
+Mega Menu
+Menu icon hamburger
+Meteors
+Mobile app development
+Mobile menu
+Modal boxes dialog backdrop pseudo element
+Modal images
+More button in nav
+Moving border
+Multiple step form loader
+Music Player
+Navbar on image
+Navbar with icons
+Neumorphism
+Newsletter
+Next previous buttons
+Notes
+Notification button
+Off-canvas menu
+Offline detection
+Outline buttons
+Overlay effect
+Pagescroll Menu smooth
+Pagination
+Parallax scroll
+Particles
+Password validation
+Pattern lock
+Pill buttons
+Pill navigation
+Place image or video inside silhouette
+Placeholder color and vanish input
+Play iframe embedded youtube video on click of a button
+Popovers
+Popup chat window
+Popup form
+Popup to show youtube video inside iframe [closed]
+Popups
+Portfolio Filtering
+Portfolio Gallery
+Portrait image effect
+Prefer color scheme
+Preloader
+Pricing Table
+Product card
+Profile card
+Progress bars
+Pseudo before and after
+QR scanner
+Quantity increment decrement
+Quiz
+Quotation
+Quote slideshow
+Range sliders
+Read more (Expand and Collapse)
+Redirect webpage
+Register Form
+Remove
+Remove Property
+removeClass
+Responsive floats
+Responsive form
+Responsive header
+Responsive iframes
+Responsive images
+Responsive navbar with dropdown
+Responsive sidebar
+Responsive tables
+Responsive text
+Right aligned menu links
+Round buttons
+Rounded Images
+Scroll Drawing
+Scroll indicator
+Scroll page horizontally with mouse wheel
+Scroll to top bottom
+Search bar
+Search button
+Search menu
+Section Counter
+Selectable
+Shake an image
+Shapes
+Share box social media
+Shooting Stars
+Show
+Show and hide div on checkbox
+Show/Force Scrollbar
+Shrink header on scroll
+Shrink navigation menu on scroll
+Side by side images
+Side down bar on scroll
+Side navigation
+Side-by-Side Tables
+Signup form
+Single page with smooth scrolling fixed navigation
+Skills bars
+slideDown
+Slideshow Carousel
+Slideshow gallery
+Slideshow with audio player
+slideToggle
+slideUp
+Smooth scrolling
+Snackbar
+Social Login form
+Social media buttons
+Sort list
+Sort table
+Sparkles
+Speed Meter
+Split buttons
+Split screen
+Spotlight
+Spotlight New
+Sprite
+Sprite spin
+Stacked form
+Star rating
+Sticky Element
+Sticky footer
+Sticky header
+Sticky Image
+Sticky navbar
+Sticky Scroll Reveal
+Sticky social bar
+Stroke text
+Style hr
+Subnavigation menu
+Svg
+SVG Mask Effect
+Tab Gallery
+Tabbed
+Table
+Tel
+Testimonials
+Text buttons
+Text generate effect
+Text hover effect
+Text image effect
+Text Reveal card
+Text Rotator
+Text Selection color
+Thumbnails
+Ticker marquee
+Timeline
+To do list
+Toasts
+Toggle
+Toggle darkmode
+Toggle like and dislike
+Toggle Password visibility
+Toggle SHOW & HIDE
+Toggle Switch TURN ON & OFF
+Toggle text
+ToggleClass
+Toggling styles on label active focus for input field
+Tooltips
+Top navigation
+Tracing Beam
+Transition on hover
+Transparent image text
+Tree view
+Trigger button on enter
+Truncate String with Ellipsis
+Turn off autocomplete
+Turn off spellcheck
+Typewriter effect
+Typical device breakpoints
+User rating
+Vertical button group
+Vertical line
+Vertical menu
+Video
+Vortex
+Wrap text
+Zebra striping a table
+Zig zag with layout
+Zoom hover
+Dropmorphism 
+Skeuomorphism 
