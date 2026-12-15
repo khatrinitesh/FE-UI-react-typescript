@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+:root {
+  --palette-primary: #D6A151;
+  --palette-secondary: #D06925;
+  --palette-accent: #A73A25;
+  --palette-surface: #F1E9DA;
+
+  --color-primary: var(--palette-primary);
+  --color-secondary: var(--palette-secondary);
+  --color-accent: var(--palette-accent);
+  --color-surface: var(--palette-surface);
+
+  --font-size-2: 2px;
+  --font-size-4: 4px;
+  --font-size-6: 6px;
+  --font-size-8: 8px;
+  --font-size-10: 10px;
+  --font-size-12: 12px;
+  --font-size-14: 14px;
+  --font-size-16: 16px;
+  --font-size-18: 18px;
+  --font-size-20: 20px;
+  --font-size-22: 22px;
+  --font-size-24: 24px;
+  --font-size-26: 26px;
+  --font-size-28: 28px;
+  --font-size-30: 30px;
+  --font-size-32: 32px;
+  --font-size-34: 34px;
+  --font-size-36: 36px;
+  --font-size-38: 38px;
+  --font-size-40: 40px;
+  --font-size-42: 42px;
+  --font-size-44: 44px;
+  --font-size-46: 46px;
+  --font-size-48: 48px;
+  --font-size-50: 50px;
+  --font-size-52: 52px;
+  --font-size-54: 54px;
+  --font-size-56: 56px;
+  --font-size-58: 58px;
+  --font-size-60: 60px;
+  --font-size-62: 62px;
+  --font-size-64: 64px;
+  --font-size-66: 66px;
+  --font-size-68: 68px;
+  --font-size-70: 70px;
+  --font-size-72: 72px;
+  --font-size-74: 74px;
+  --font-size-76: 76px;
+  --font-size-78: 78px;
+  --font-size-80: 80px;
+  --font-size-82: 82px;
+  --font-size-84: 84px;
+  --font-size-86: 86px;
+  --font-size-88: 88px;
+  --font-size-90: 90px;
+  --font-size-92: 92px;
+  --font-size-94: 94px;
+  --font-size-96: 96px;
+  --font-size-98: 98px;
+  --font-size-100: 100px;
+}
+
+@theme inline {
+  --color-primary: var(--palette-primary);
+  --color-secondary: var(--palette-secondary);
+  --color-accent: var(--palette-accent);
+  --color-surface: var(--palette-surface);
+
+  --breakpoint-3xl: 1440px;
+  --breakpoint-4xl: 1920px;
+  --breakpoint-5xl: 2500px;
+  --breakpoint-6xl: 3000px;
+
+  --text-2: var(--font-size-2);
+  --text-4: var(--font-size-4);
+  --text-6: var(--font-size-6);
+  --text-8: var(--font-size-8);
+  --text-10: var(--font-size-10);
+  --text-12: var(--font-size-12);
+  --text-14: var(--font-size-14);
+  --text-16: var(--font-size-16);
+  --text-18: var(--font-size-18);
+  --text-20: var(--font-size-20);
+  --text-22: var(--font-size-22);
+  --text-24: var(--font-size-24);
+  --text-26: var(--font-size-26);
+  --text-28: var(--font-size-28);
+  --text-30: var(--font-size-30);
+  --text-32: var(--font-size-32);
+  --text-34: var(--font-size-34);
+  --text-36: var(--font-size-36);
+  --text-38: var(--font-size-38);
+  --text-40: var(--font-size-40);
+  --text-42: var(--font-size-42);
+  --text-44: var(--font-size-44);
+  --text-46: var(--font-size-46);
+  --text-48: var(--font-size-48);
+  --text-50: var(--font-size-50);
+  --text-52: var(--font-size-52);
+  --text-54: var(--font-size-54);
+  --text-56: var(--font-size-56);
+  --text-58: var(--font-size-58);
+  --text-60: var(--font-size-60);
+  --text-62: var(--font-size-62);
+  --text-64: var(--font-size-64);
+  --text-66: var(--font-size-66);
+  --text-68: var(--font-size-68);
+  --text-70: var(--font-size-70);
+  --text-72: var(--font-size-72);
+  --text-74: var(--font-size-74);
+  --text-76: var(--font-size-76);
+  --text-78: var(--font-size-78);
+  --text-80: var(--font-size-80);
+  --text-82: var(--font-size-82);
+  --text-84: var(--font-size-84);
+  --text-86: var(--font-size-86);
+  --text-88: var(--font-size-88);
+  --text-90: var(--font-size-90);
+  --text-92: var(--font-size-92);
+  --text-94: var(--font-size-94);
+  --text-96: var(--font-size-96);
+  --text-98: var(--font-size-98);
+  --text-100: var(--font-size-100);
+}
+
+.hero {
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: clamp(24px, 6vw, 96px);
+  background-color: var(--color-surface);
+}
+
+.hero__content {
+  width: min(100%, 900px);
+}
+
+.hero h1 {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: clamp(var(--font-size-40), 8vw, var(--font-size-80));
+  line-height: 1.05;
+}
+
+.hero h2 {
+  margin: 24px 0 0;
+  font-size: clamp(var(--font-size-28), 5vw, var(--font-size-48));
+  line-height: 1.15;
+}
+
+.hero h3 {
+  margin: 20px 0 0;
+  color: var(--color-secondary);
+  font-size: clamp(var(--font-size-20), 3.5vw, var(--font-size-32));
+  line-height: 1.25;
+}
+
+.hero p {
+  max-width: 60ch;
+  margin: 16px 0 0;
+  color: var(--color-accent);
+  font-size: clamp(var(--font-size-16), 1.5vw, var(--font-size-20));
+  line-height: 1.6;
+}
+
+.viewport-size {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 8px 12px;
+  border: 1px solid var(--color-primary);
+  border-radius: 6px;
+  color: var(--color-accent);
+  font-size: var(--font-size-14);
+  font-variant-numeric: tabular-nums;
+}
