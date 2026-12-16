@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+:root {
+  --palette-espresso: #1F1714;
+  --palette-bark: #372A25;
+  --palette-terracotta: #DD6F40;
+  --palette-blush: #E4D4CD;
+
+  --font-size-2: clamp(0.09375rem, 0.1389vw, 0.125rem);
+  --font-size-4: clamp(0.1875rem, 0.2778vw, 0.25rem);
+  --font-size-6: clamp(0.28125rem, 0.4167vw, 0.375rem);
+  --font-size-8: clamp(0.375rem, 0.5556vw, 0.5rem);
+  --font-size-10: clamp(0.46875rem, 0.6944vw, 0.625rem);
+  --font-size-12: clamp(0.5625rem, 0.8333vw, 0.75rem);
+  --font-size-14: clamp(0.65625rem, 0.9722vw, 0.875rem);
+  --font-size-16: clamp(0.75rem, 1.1111vw, 1rem);
+  --font-size-18: clamp(0.84375rem, 1.25vw, 1.125rem);
+  --font-size-20: clamp(0.9375rem, 1.3889vw, 1.25rem);
+  --font-size-22: clamp(1.03125rem, 1.5278vw, 1.375rem);
+  --font-size-24: clamp(1.125rem, 1.6667vw, 1.5rem);
+  --font-size-26: clamp(1.21875rem, 1.8056vw, 1.625rem);
+  --font-size-28: clamp(1.3125rem, 1.9444vw, 1.75rem);
+  --font-size-30: clamp(1.40625rem, 2.0833vw, 1.875rem);
+  --font-size-32: clamp(1.5rem, 2.2222vw, 2rem);
+  --font-size-34: clamp(1.59375rem, 2.3611vw, 2.125rem);
+  --font-size-36: clamp(1.6875rem, 2.5vw, 2.25rem);
+  --font-size-38: clamp(1.78125rem, 2.6389vw, 2.375rem);
+  --font-size-40: clamp(1.875rem, 2.7778vw, 2.5rem);
+  --font-size-42: clamp(1.96875rem, 2.9167vw, 2.625rem);
+  --font-size-44: clamp(2.0625rem, 3.0556vw, 2.75rem);
+  --font-size-46: clamp(2.15625rem, 3.1944vw, 2.875rem);
+  --font-size-48: clamp(2.25rem, 3.3333vw, 3rem);
+  --font-size-50: clamp(2.34375rem, 3.4722vw, 3.125rem);
+  --font-size-52: clamp(2.4375rem, 3.6111vw, 3.25rem);
+  --font-size-54: clamp(2.53125rem, 3.75vw, 3.375rem);
+  --font-size-56: clamp(2.625rem, 3.8889vw, 3.5rem);
+  --font-size-58: clamp(2.71875rem, 4.0278vw, 3.625rem);
+  --font-size-60: clamp(2.8125rem, 4.1667vw, 3.75rem);
+  --font-size-62: clamp(2.90625rem, 4.3056vw, 3.875rem);
+  --font-size-64: clamp(3rem, 4.4444vw, 4rem);
+  --font-size-66: clamp(3.09375rem, 4.5833vw, 4.125rem);
+  --font-size-68: clamp(3.1875rem, 4.7222vw, 4.25rem);
+  --font-size-70: clamp(3.28125rem, 4.8611vw, 4.375rem);
+  --font-size-72: clamp(3.375rem, 5vw, 4.5rem);
+  --font-size-74: clamp(3.46875rem, 5.1389vw, 4.625rem);
+  --font-size-76: clamp(3.5625rem, 5.2778vw, 4.75rem);
+  --font-size-78: clamp(3.65625rem, 5.4167vw, 4.875rem);
+  --font-size-80: clamp(3.75rem, 5.5556vw, 5rem);
+  --font-size-82: clamp(3.84375rem, 5.6944vw, 5.125rem);
+  --font-size-84: clamp(3.9375rem, 5.8333vw, 5.25rem);
+  --font-size-86: clamp(4.03125rem, 5.9722vw, 5.375rem);
+  --font-size-88: clamp(4.125rem, 6.1111vw, 5.5rem);
+  --font-size-90: clamp(4.21875rem, 6.25vw, 5.625rem);
+  --font-size-92: clamp(4.3125rem, 6.3889vw, 5.75rem);
+  --font-size-94: clamp(4.40625rem, 6.5278vw, 5.875rem);
+  --font-size-96: clamp(4.5rem, 6.6667vw, 6rem);
+  --font-size-98: clamp(4.59375rem, 6.8056vw, 6.125rem);
+  --font-size-100: clamp(4.6875rem, 6.9444vw, 6.25rem);
+}
+
+@theme {
+  --color-espresso: var(--palette-espresso);
+  --color-bark: var(--palette-bark);
+  --color-terracotta: var(--palette-terracotta);
+  --color-blush: var(--palette-blush);
+
+    --text-2: var(--font-size-2);
+  --text-4: var(--font-size-4);
+  --text-6: var(--font-size-6);
+  --text-8: var(--font-size-8);
+  --text-10: var(--font-size-10);
+  --text-12: var(--font-size-12);
+  --text-14: var(--font-size-14);
+  --text-16: var(--font-size-16);
+  --text-18: var(--font-size-18);
+  --text-20: var(--font-size-20);
+  --text-22: var(--font-size-22);
+  --text-24: var(--font-size-24);
+  --text-26: var(--font-size-26);
+  --text-28: var(--font-size-28);
+  --text-30: var(--font-size-30);
+  --text-32: var(--font-size-32);
+  --text-34: var(--font-size-34);
+  --text-36: var(--font-size-36);
+  --text-38: var(--font-size-38);
+  --text-40: var(--font-size-40);
+  --text-42: var(--font-size-42);
+  --text-44: var(--font-size-44);
+  --text-46: var(--font-size-46);
+  --text-48: var(--font-size-48);
+  --text-50: var(--font-size-50);
+  --text-52: var(--font-size-52);
+  --text-54: var(--font-size-54);
+  --text-56: var(--font-size-56);
+  --text-58: var(--font-size-58);
+  --text-60: var(--font-size-60);
+  --text-62: var(--font-size-62);
+  --text-64: var(--font-size-64);
+  --text-66: var(--font-size-66);
+  --text-68: var(--font-size-68);
+  --text-70: var(--font-size-70);
+  --text-72: var(--font-size-72);
+  --text-74: var(--font-size-74);
+  --text-76: var(--font-size-76);
+  --text-78: var(--font-size-78);
+  --text-80: var(--font-size-80);
+  --text-82: var(--font-size-82);
+  --text-84: var(--font-size-84);
+  --text-86: var(--font-size-86);
+  --text-88: var(--font-size-88);
+  --text-90: var(--font-size-90);
+  --text-92: var(--font-size-92);
+  --text-94: var(--font-size-94);
+  --text-96: var(--font-size-96);
+  --text-98: var(--font-size-98);
+  --text-100: var(--font-size-100);
+}
+
+.bodyWrapper,.rootWrapper{
+  height: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+
+html{
+  scroll-behavior: smooth;
+}
